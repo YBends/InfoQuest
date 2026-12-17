@@ -1,0 +1,47 @@
+const modulos = [
+{nombre:'Fundamentos de software', lecciones:[['Software y hardware','El software es el conjunto de programas e instrucciones. El hardware son las piezas físicas, como el teclado y la pantalla.'],['Tipos de software','El software de sistema administra recursos; el de aplicación permite realizar tareas; el de programación ayuda a crear programas.'],['Ejemplos y uso','Un navegador es una aplicación. Un sistema operativo administra el equipo. Un editor de código permite escribir programas.'],['Archivos y programas','Un archivo guarda información. Un programa puede abrir o modificar archivos compatibles. La extensión orienta sobre su formato.']], preguntas:[
+['¿Qué es el software?','Conjunto de programas','Una pantalla','Un cable',0,'El software reúne programas e instrucciones.'],
+['¿Cuál es hardware?','Navegador','Teclado','Editor de texto',1,'El teclado es un componente físico.'],
+['¿Qué tipo de software permite escribir documentos?','Aplicación','Hardware','Sistema de alimentación',0,'Las aplicaciones permiten realizar tareas concretas.'],
+['¿Qué administra recursos del equipo?','Una imagen','Software de sistema','Un documento',1,'El software de sistema administra recursos.'],
+['¿Cuál es una aplicación?','Navegador web','Memoria RAM','Procesador',0,'El navegador es un programa de aplicación.'],
+['¿Qué ayuda a crear programas?','Software de programación','Monitor','Ratón',0,'Las herramientas de programación ayudan a desarrollar código.'],
+['¿Qué guarda información?','Un archivo','Solo el teclado','Un cable',0,'Los archivos almacenan información.'],
+['¿Qué indica normalmente una extensión?','El formato del archivo','El precio del equipo','La marca del monitor',0,'La extensión orienta sobre el formato.'],
+['¿Qué diferencia hay entre hardware y software?','Son idénticos','Físico frente a programas','Ambos son cables',1,'El hardware es físico y el software son programas.'],
+['¿Qué necesitas para editar un texto digital?','Una aplicación compatible','Solo una pantalla apagada','Un cable de red únicamente',0,'Un editor compatible permite modificar el texto.']]},
+{nombre:'Sistemas operativos',lecciones:[['Función principal','El sistema operativo administra recursos como memoria, procesador y dispositivos, y permite ejecutar aplicaciones.'],['Ejemplos','Windows, Linux y macOS son sistemas operativos de escritorio. Android e iOS se usan en dispositivos móviles.'],['Archivos y carpetas','Las carpetas organizan archivos. Copiar crea otra instancia; mover cambia su ubicación.'],['Aplicaciones y procesos','Un proceso es un programa en ejecución. El sistema operativo coordina su uso de recursos y gestiona permisos.']],preguntas:[
+['¿Para qué sirve un sistema operativo?','Administrar recursos','Fabricar cables','Imprimir sin equipo',0,'Administra recursos y permite ejecutar aplicaciones.'],
+['¿Cuál es un sistema operativo?','Teclado','Linux','Documento PDF',1,'Linux se utiliza en sistemas operativos basados en su núcleo.'],
+['¿Cuál se usa en móviles?','Android','RAM','Un monitor',0,'Android es un sistema operativo móvil.'],
+['¿Qué organiza archivos?','Carpetas','Ventiladores','Cables',0,'Las carpetas ayudan a organizar archivos.'],
+['¿Qué hace copiar un archivo?','Crea otra copia','Apaga el equipo','Borra siempre el original',0,'Copiar conserva el original y crea otra copia.'],
+['¿Qué significa mover un archivo?','Cambiar su ubicación','Cambiar el procesador','Duplicar siempre el archivo',0,'Mover cambia la ubicación del archivo.'],
+['¿Qué es un proceso?','Un programa en ejecución','Una carpeta vacía','Una pantalla',0,'Un proceso es un programa en ejecución.'],
+['¿Qué recurso administra el sistema?','Memoria RAM','Solo el escritorio físico','El color de la mesa',0,'El sistema administra la memoria disponible.'],
+['¿Para qué sirven los permisos?','Controlar acceso','Aumentar el tamaño del monitor','Cargar una batería',0,'Los permisos controlan el acceso a recursos.'],
+['¿Qué es macOS?','Un sistema operativo','Un cable','Una memoria física',0,'macOS es un sistema operativo de escritorio.']]},
+{nombre:'Soporte técnico básico',lecciones:[['Identificar el problema','Describe qué ocurre, cuándo empezó y qué mensaje aparece. Evita cambiar muchas cosas a la vez.'],['Comprobaciones básicas','Comprueba que los cables externos estén conectados y que los dispositivos estén encendidos. Consulta las indicaciones del fabricante.'],['Problemas frecuentes','Si una aplicación no responde, guarda el trabajo cuando sea posible y ciérrala de forma normal. Si el problema continúa, pide ayuda al responsable.'],['Comunicar y registrar','Anota síntomas y acciones realizadas. No compartas contraseñas. Escala problemas que requieran abrir equipos o permisos especiales.']],preguntas:[
+['¿Qué hacer primero ante un problema?','Identificar síntomas','Cambiar todas las piezas','Borrar archivos',0,'Identificar síntomas ayuda a orientar la revisión.'],
+['Si el monitor no muestra imagen, ¿qué revisar primero?','Conexiones externas y encendido','Abrir la fuente','Desarmar el monitor',0,'Empieza por comprobaciones externas seguras.'],
+['¿Qué conviene registrar?','Síntomas y acciones','Contraseñas ajenas','Datos sin relación',0,'El registro ayuda a dar seguimiento.'],
+['¿Qué hacer antes de cerrar una aplicación?','Guardar si es posible','Borrar documentos','Desconectar todo',0,'Guardar reduce el riesgo de perder trabajo.'],
+['¿Qué ayuda a explicar un error?','Mensaje exacto','Adivinar sin revisar','Ocultar el problema',0,'El mensaje aporta información útil.'],
+['¿Qué hacer si falta autorización?','Consultar al responsable','Usar contraseñas ajenas','Ignorar permisos',0,'Se deben respetar los permisos.'],
+['¿Qué es útil preguntar?','Cuándo empezó el problema','La contraseña del usuario','Datos privados sin motivo',0,'Saber cuándo empezó ayuda a comprender el problema.'],
+['¿Por qué cambiar una cosa a la vez?','Para identificar qué influyó','Para borrar datos','Para aumentar errores',0,'Así es más fácil identificar qué cambio tuvo efecto.'],
+['¿Qué hacer ante olor a quemado?','Dejar de usar y avisar a un adulto responsable','Abrir la fuente','Seguir usando el equipo',0,'Deja de usarlo y solicita ayuda responsable.'],
+['¿Qué es escalar un problema?','Derivarlo a personal autorizado','Ocultarlo','Repetir cambios sin registro',0,'Se deriva cuando requiere conocimientos o permisos adicionales.']]},
+{nombre:'Mantenimiento de computadoras',lecciones:[['Preventivo y correctivo','El preventivo busca reducir fallas mediante cuidados periódicos. El correctivo atiende fallas que ya ocurrieron.'],['Cuidado externo','Mantén el espacio ventilado y limpio. Apaga y desconecta el equipo antes de limpiar el exterior siguiendo las indicaciones del fabricante.'],['Copias y actualizaciones','Las copias de seguridad permiten recuperar información. Las actualizaciones oficiales pueden corregir errores y mejorar el funcionamiento.'],['Seguridad','No abras fuentes de alimentación ni pantallas. Para tareas internas solicita ayuda de personal capacitado. Evita líquidos cerca del equipo.']],preguntas:[
+['¿Qué busca el mantenimiento preventivo?','Reducir fallas','Provocar fallas','Eliminar siempre archivos',0,'Busca reducir la probabilidad de fallas.'],
+['¿Qué es mantenimiento correctivo?','Atender una falla existente','Decorar el equipo','Cambiar el fondo de pantalla',0,'El correctivo responde a una falla.'],
+['¿Qué hacer antes de limpiar el exterior?','Apagar y desconectar','Verter agua','Abrir la fuente',0,'Apagar y desconectar ayuda a realizar la limpieza con seguridad.'],
+['¿Para qué sirve una copia de seguridad?','Recuperar información','Aumentar el brillo','Reparar cables',0,'Permite recuperar datos si se pierden.'],
+['¿Qué favorece la ventilación?','Dejar libres las rejillas','Tapar las rejillas','Poner líquidos encima',0,'Las rejillas libres permiten circular el aire.'],
+['¿De dónde obtener actualizaciones?','Fuentes oficiales','Cualquier anuncio','Archivos desconocidos',0,'Usa fuentes oficiales y autorizadas.'],
+['¿Quién debe atender tareas internas complejas?','Personal capacitado','Cualquier persona sin experiencia','Nadie nunca',0,'Las tareas internas requieren capacitación.'],
+['¿Qué se debe evitar cerca del equipo?','Líquidos','Un escritorio estable','Ventilación',0,'Los líquidos pueden dañar el equipo.'],
+['¿Qué ejemplo es preventivo?','Limpieza externa periódica segura','Reparar una pieza rota','Sustituir una pieza averiada',0,'La limpieza periódica ayuda a prevenir problemas.'],
+['¿Qué componente no debes abrir?','Fuente de alimentación','Carpeta de documentos','Editor de texto',0,'La fuente puede conservar energía peligrosa; déjala a personal capacitado.']]}
+];
+const glosario=[['Software','Conjunto de programas e instrucciones.'],['Hardware','Componentes físicos del computador.'],['RAM','Memoria temporal usada por programas en ejecución.'],['Sistema operativo','Software que administra recursos del equipo.'],['Archivo','Unidad de información guardada.'],['Mantenimiento preventivo','Cuidados destinados a reducir fallas.'],['Copia de seguridad','Duplicado de datos para recuperarlos.'],['Proceso','Programa en ejecución.']];

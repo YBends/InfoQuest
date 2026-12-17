@@ -1,0 +1,8 @@
+INFOQUEST — Guía rápida accesible
+1. Extrae todo el ZIP y abre la carpeta InfoQuest en Visual Studio Code.
+2. Abre index.html en un navegador actualizado. No requiere instalación ni internet para las lecciones.
+3. En Accesibilidad puedes activar texto grande, alto contraste y lectura en voz alta. La lectura depende del navegador y de las voces instaladas; algunas pueden requerir conexión.
+4. Usa Tab y Mayús+Tab para navegar; Enter o Espacio para activar botones. El enlace Saltar al contenido evita recorrer el encabezado.
+5. El progreso y los ajustes se guardan localmente cuando el navegador lo permite. No se sincronizan entre dispositivos.
+6. datos.js contiene lecciones y preguntas; app.js contiene la lógica; estilos.css el diseño.
+7. Prueba en móvil, tableta y computadora, y con un lector de pantalla si es posible. Esta versión no constituye una certificación formal de accesibilidad.
